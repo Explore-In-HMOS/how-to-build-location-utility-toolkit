@@ -1,0 +1,9 @@
+{
+  "color": [
+    { "name": "app_bg", "value": "#000000" },
+    { "name": "list_item_bg", "value": "#0D1117" },
+    { "name": "font_primary", "value": "#E0E0E0" },
+    { "name": "font_secondary", "value": "#6B7685" },
+    { "name": "font_accent", "value": "#4A7AE0" }
+  ]
+}

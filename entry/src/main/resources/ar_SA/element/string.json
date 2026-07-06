@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "page_header",
+      "value": "اللغة والمنطقة"
+    },
+    {
+      "name": "btn_cancel",
+      "value": "إلغاء"
+    },
+    {
+      "name": "btn_confirm",
+      "value": "تأكيد"
+    },
+    {
+      "name": "toast_applied",
+      "value": "تم تطبيق اللغة."
+    },
+    {
+      "name": "toast_error",
+      "value": "تعذر إنشاء المعاينة."
+    }
+  ]
+}

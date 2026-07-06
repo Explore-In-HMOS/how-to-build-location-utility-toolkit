@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "page_header",
+      "value": "SPRACHE & REGION"
+    },
+    {
+      "name": "btn_cancel",
+      "value": "Abbrechen"
+    },
+    {
+      "name": "btn_confirm",
+      "value": "Bestätigen"
+    },
+    {
+      "name": "toast_applied",
+      "value": "Sprache angewendet."
+    },
+    {
+      "name": "toast_error",
+      "value": "Vorschau konnte nicht erstellt werden."
+    }
+  ]
+}

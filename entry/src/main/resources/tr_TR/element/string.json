@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "page_header",
+      "value": "DİL & BÖLGE"
+    },
+    {
+      "name": "btn_cancel",
+      "value": "Vazgeç"
+    },
+    {
+      "name": "btn_confirm",
+      "value": "Onayla"
+    },
+    {
+      "name": "toast_applied",
+      "value": "Dil uygulandı."
+    },
+    {
+      "name": "toast_error",
+      "value": "Önizleme oluşturulamadı."
+    }
+  ]
+}

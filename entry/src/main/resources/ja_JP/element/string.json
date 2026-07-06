@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "page_header",
+      "value": "言語と地域"
+    },
+    {
+      "name": "btn_cancel",
+      "value": "キャンセル"
+    },
+    {
+      "name": "btn_confirm",
+      "value": "確認"
+    },
+    {
+      "name": "toast_applied",
+      "value": "言語が適用されました。"
+    },
+    {
+      "name": "toast_error",
+      "value": "プレビューを作成できませんでした。"
+    }
+  ]
+}

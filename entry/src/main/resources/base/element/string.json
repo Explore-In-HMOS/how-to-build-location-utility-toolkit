@@ -1,0 +1,40 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Locale Shift Preview module"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Locale shift preview screen"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Locale Preview"
+    },
+    {
+      "name": "label_notif",
+      "value": "Notifications"
+    },
+    {
+      "name": "page_header",
+      "value": "LANGUAGE & REGION"
+    },
+    {
+      "name": "btn_cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "btn_confirm",
+      "value": "Confirm"
+    },
+    {
+      "name": "toast_applied",
+      "value": "Language applied."
+    },
+    {
+      "name": "toast_error",
+      "value": "Could not build preview."
+    }
+  ]
+}
